@@ -1,0 +1,1303 @@
+[
+  {
+    "patient_id": "P015",
+    "patient_name": "Martina Valentini",
+    "treatment": "Dental Check-up",
+    "total": 40,
+    "currency": "EUR",
+    "invoice_date": "2026-06-21",
+    "due_date": "2026-07-21",
+    "payments": [
+      {
+        "id": "PAY-0007",
+        "date": "2026-06-23",
+        "amount": 40,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0001"
+  },
+  {
+    "patient_id": "P031",
+    "patient_name": "Luca Gallo",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "USD",
+    "invoice_date": "2026-06-22",
+    "due_date": "2026-07-22",
+    "payments": [
+      {
+        "id": "PAY-0017",
+        "date": "2026-06-27",
+        "amount": 380,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0002"
+  },
+  {
+    "patient_id": "P018",
+    "patient_name": "Nicola Mancini",
+    "treatment": "Dental Crown",
+    "total": 650,
+    "currency": "EUR",
+    "invoice_date": "2026-06-23",
+    "due_date": "2026-07-23",
+    "payments": [
+      {
+        "id": "PAY-0011",
+        "date": "2026-06-23",
+        "amount": 325,
+        "method": "Cash"
+      },
+      {
+        "id": "PAY-0012",
+        "date": "2026-06-30",
+        "amount": 325,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0003"
+  },
+  {
+    "patient_id": "P018",
+    "patient_name": "Nicola Mancini",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "EUR",
+    "invoice_date": "2026-06-27",
+    "due_date": "2026-07-27",
+    "payments": [
+      {
+        "id": "PAY-0009",
+        "date": "2026-06-27",
+        "amount": 190,
+        "method": "Card"
+      },
+      {
+        "id": "PAY-0010",
+        "date": "2026-07-04",
+        "amount": 190,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0004"
+  },
+  {
+    "patient_id": "P108",
+    "patient_name": "Francesca Villa",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "EUR",
+    "invoice_date": "2026-06-29",
+    "due_date": "2026-07-13",
+    "payments": [
+      {
+        "id": "PAY-0052",
+        "date": "2026-07-03",
+        "amount": 380,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0005"
+  },
+  {
+    "patient_id": "P053",
+    "patient_name": "Riccardo Rinaldi",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "USD",
+    "invoice_date": "2026-07-01",
+    "due_date": "2026-07-15",
+    "payments": [
+      {
+        "id": "PAY-0035",
+        "date": "2026-07-06",
+        "amount": 250,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0006"
+  },
+  {
+    "patient_id": "P039",
+    "patient_name": "Francesco Santoro",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "EUR",
+    "invoice_date": "2026-07-02",
+    "due_date": "2026-07-16",
+    "payments": [
+      {
+        "id": "PAY-0021",
+        "date": "2026-07-02",
+        "amount": 125,
+        "method": "Card"
+      },
+      {
+        "id": "PAY-0022",
+        "date": "2026-07-09",
+        "amount": 125,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0007"
+  },
+  {
+    "patient_id": "P089",
+    "patient_name": "Andrea Rinaldi",
+    "treatment": "Dental Filling",
+    "total": 90,
+    "currency": "EUR",
+    "invoice_date": "2026-07-20",
+    "due_date": "2026-08-03",
+    "payments": [
+      {
+        "id": "PAY-0046",
+        "date": "2026-07-25",
+        "amount": 90,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0008"
+  },
+  {
+    "patient_id": "P111",
+    "patient_name": "Ilaria Villa",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "EUR",
+    "invoice_date": "2026-07-21",
+    "due_date": "2026-08-20",
+    "payments": [
+      {
+        "id": "PAY-0054",
+        "date": "2026-07-21",
+        "amount": 190,
+        "method": "Bank Transfer"
+      },
+      {
+        "id": "PAY-0055",
+        "date": "2026-07-28",
+        "amount": 190,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0009"
+  },
+  {
+    "patient_id": "P010",
+    "patient_name": "Irene Piras",
+    "treatment": "Dental Check-up",
+    "total": 40,
+    "currency": "USD",
+    "invoice_date": "2026-08-08",
+    "due_date": "2026-08-22",
+    "payments": [
+      {
+        "id": "PAY-0005",
+        "date": "2026-08-10",
+        "amount": 40,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0010"
+  },
+  {
+    "patient_id": "P058",
+    "patient_name": "Fabio Rinaldi",
+    "treatment": "Clear Aligners",
+    "total": 2400,
+    "currency": "EUR",
+    "invoice_date": "2026-08-17",
+    "due_date": "2026-09-16",
+    "payments": [
+      {
+        "id": "PAY-0040",
+        "date": "2026-08-22",
+        "amount": 2400,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0011"
+  },
+  {
+    "patient_id": "P042",
+    "patient_name": "Bruno Farina",
+    "treatment": "Dental Cleaning",
+    "total": 60,
+    "currency": "USD",
+    "invoice_date": "2026-08-19",
+    "due_date": "2026-09-02",
+    "payments": [
+      {
+        "id": "PAY-0024",
+        "date": "2026-08-22",
+        "amount": 60,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0012"
+  },
+  {
+    "patient_id": "P010",
+    "patient_name": "Irene Piras",
+    "treatment": "Clear Aligners",
+    "total": 2400,
+    "currency": "USD",
+    "invoice_date": "2026-08-28",
+    "due_date": "2026-09-11",
+    "payments": [
+      {
+        "id": "PAY-0006",
+        "date": "2026-08-28",
+        "amount": 2400,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0013"
+  },
+  {
+    "patient_id": "P055",
+    "patient_name": "Elisa Colombo",
+    "treatment": "Teeth Whitening",
+    "total": 280,
+    "currency": "EUR",
+    "invoice_date": "2026-09-21",
+    "due_date": "2026-10-21",
+    "payments": [
+      {
+        "id": "PAY-0036",
+        "date": "2026-09-25",
+        "amount": 280,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0014"
+  },
+  {
+    "patient_id": "P115",
+    "patient_name": "Salvatore Piras",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "EUR",
+    "invoice_date": "2026-09-29",
+    "due_date": "2026-10-13",
+    "payments": [
+      {
+        "id": "PAY-0058",
+        "date": "2026-10-04",
+        "amount": 250,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0015"
+  },
+  {
+    "patient_id": "P044",
+    "patient_name": "Riccardo Testa",
+    "treatment": "Tooth Extraction",
+    "total": 120,
+    "currency": "EUR",
+    "invoice_date": "2026-09-30",
+    "due_date": "2026-10-14",
+    "payments": [
+      {
+        "id": "PAY-0025",
+        "date": "2026-09-30",
+        "amount": 60,
+        "method": "Card"
+      },
+      {
+        "id": "PAY-0026",
+        "date": "2026-10-07",
+        "amount": 60,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0016"
+  },
+  {
+    "patient_id": "P089",
+    "patient_name": "Andrea Rinaldi",
+    "treatment": "Fluoride Treatment",
+    "total": 35,
+    "currency": "EUR",
+    "invoice_date": "2026-09-30",
+    "due_date": "2026-10-30",
+    "payments": [
+      {
+        "id": "PAY-0045",
+        "date": "2026-10-03",
+        "amount": 35,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0017"
+  },
+  {
+    "patient_id": "P001",
+    "patient_name": "Marin Jabri",
+    "treatment": "Dental Cleaning",
+    "total": 60,
+    "currency": "EUR",
+    "invoice_date": "2026-10-01",
+    "due_date": "2026-10-31",
+    "payments": [
+      {
+        "id": "PAY-0001",
+        "date": "2026-10-03",
+        "amount": 60,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0018"
+  },
+  {
+    "patient_id": "P030",
+    "patient_name": "Daniele Martini",
+    "treatment": "Dental Crown",
+    "total": 650,
+    "currency": "EUR",
+    "invoice_date": "2026-10-01",
+    "due_date": "2026-10-31",
+    "payments": [
+      {
+        "id": "PAY-0015",
+        "date": "2026-10-01",
+        "amount": 325,
+        "method": "Cash"
+      },
+      {
+        "id": "PAY-0016",
+        "date": "2026-10-08",
+        "amount": 325,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0019"
+  },
+  {
+    "patient_id": "P057",
+    "patient_name": "Antonio Mariani",
+    "treatment": "Dental Filling",
+    "total": 90,
+    "currency": "USD",
+    "invoice_date": "2026-10-02",
+    "due_date": "2026-10-16",
+    "payments": [
+      {
+        "id": "PAY-0039",
+        "date": "2026-10-07",
+        "amount": 90,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0020"
+  },
+  {
+    "patient_id": "P046",
+    "patient_name": "Elena Testa",
+    "treatment": "Dental Implant",
+    "total": 1400,
+    "currency": "EUR",
+    "invoice_date": "2026-10-07",
+    "due_date": "2026-10-21",
+    "payments": [
+      {
+        "id": "PAY-0027",
+        "date": "2026-10-12",
+        "amount": 1400,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0021"
+  },
+  {
+    "patient_id": "P047",
+    "patient_name": "Cristian Piras",
+    "treatment": "Tooth Extraction",
+    "total": 120,
+    "currency": "USD",
+    "invoice_date": "2026-10-08",
+    "due_date": "2026-11-07",
+    "payments": [
+      {
+        "id": "PAY-0028",
+        "date": "2026-10-10",
+        "amount": 120,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0022"
+  },
+  {
+    "patient_id": "P092",
+    "patient_name": "Luca Parisi",
+    "treatment": "Teeth Whitening",
+    "total": 280,
+    "currency": "EUR",
+    "invoice_date": "2026-10-09",
+    "due_date": "2026-10-23",
+    "payments": [
+      {
+        "id": "PAY-0047",
+        "date": "2026-10-09",
+        "amount": 140,
+        "method": "Bank Transfer"
+      },
+      {
+        "id": "PAY-0048",
+        "date": "2026-10-16",
+        "amount": 140,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0023"
+  },
+  {
+    "patient_id": "P005",
+    "patient_name": "Sofia Romano",
+    "treatment": "Dental Filling",
+    "total": 180,
+    "currency": "EUR",
+    "invoice_date": "2026-10-11",
+    "due_date": "2026-11-10",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0024"
+  },
+  {
+    "patient_id": "P084",
+    "patient_name": "Federica Gallo",
+    "treatment": "Dental Crown",
+    "total": 650,
+    "currency": "EUR",
+    "invoice_date": "2026-10-11",
+    "due_date": "2026-11-10",
+    "payments": [
+      {
+        "id": "PAY-0042",
+        "date": "2026-10-11",
+        "amount": 325,
+        "method": "Cash"
+      },
+      {
+        "id": "PAY-0043",
+        "date": "2026-10-18",
+        "amount": 325,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0025"
+  },
+  {
+    "patient_id": "P042",
+    "patient_name": "Bruno Farina",
+    "treatment": "Braces Consultation",
+    "total": 50,
+    "currency": "USD",
+    "invoice_date": "2026-10-16",
+    "due_date": "2026-10-30",
+    "payments": [
+      {
+        "id": "PAY-0023",
+        "date": "2026-10-21",
+        "amount": 50,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0026"
+  },
+  {
+    "patient_id": "P116",
+    "patient_name": "Antonio Fabbri",
+    "treatment": "Clear Aligners",
+    "total": 2400,
+    "currency": "EUR",
+    "invoice_date": "2026-10-21",
+    "due_date": "2026-11-04",
+    "payments": [
+      {
+        "id": "PAY-0059",
+        "date": "2026-10-23",
+        "amount": 960,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0027"
+  },
+  {
+    "patient_id": "P023",
+    "patient_name": "Vincenzo Bruno",
+    "treatment": "Porcelain Veneers",
+    "total": 450,
+    "currency": "USD",
+    "invoice_date": "2026-10-22",
+    "due_date": "2026-11-21",
+    "payments": [
+      {
+        "id": "PAY-0013",
+        "date": "2026-10-24",
+        "amount": 270,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0028"
+  },
+  {
+    "patient_id": "P049",
+    "patient_name": "Francesco Bernardi",
+    "treatment": "Dental Implant",
+    "total": 1400,
+    "currency": "EUR",
+    "invoice_date": "2026-10-25",
+    "due_date": "2026-11-08",
+    "payments": [
+      {
+        "id": "PAY-0031",
+        "date": "2026-10-25",
+        "amount": 700,
+        "method": "Bank Transfer"
+      },
+      {
+        "id": "PAY-0032",
+        "date": "2026-11-01",
+        "amount": 700,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0029"
+  },
+  {
+    "patient_id": "P059",
+    "patient_name": "Claudia Piras",
+    "treatment": "Dental Crown",
+    "total": 650,
+    "currency": "USD",
+    "invoice_date": "2026-10-25",
+    "due_date": "2026-11-24",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0030"
+  },
+  {
+    "patient_id": "P003",
+    "patient_name": "Laura Ferrara",
+    "treatment": "Dental Check-up",
+    "total": 40,
+    "currency": "EUR",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-25",
+    "payments": [
+      {
+        "id": "PAY-0002",
+        "date": "2026-10-26",
+        "amount": 40,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0031"
+  },
+  {
+    "patient_id": "P053",
+    "patient_name": "Riccardo Rinaldi",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "USD",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-25",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0032"
+  },
+  {
+    "patient_id": "P115",
+    "patient_name": "Salvatore Piras",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "EUR",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-09",
+    "payments": [
+      {
+        "id": "PAY-0056",
+        "date": "2026-10-26",
+        "amount": 125,
+        "method": "Bank Transfer"
+      },
+      {
+        "id": "PAY-0057",
+        "date": "2026-11-02",
+        "amount": 125,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0033"
+  },
+  {
+    "patient_id": "P075",
+    "patient_name": "Noemi Ferri",
+    "treatment": "Teeth Whitening",
+    "total": 280,
+    "currency": "EUR",
+    "invoice_date": "2026-10-27",
+    "due_date": "2026-11-10",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0034"
+  },
+  {
+    "patient_id": "P027",
+    "patient_name": "Cristian Colombo",
+    "treatment": "Porcelain Veneers",
+    "total": 450,
+    "currency": "USD",
+    "invoice_date": "2026-10-30",
+    "due_date": "2026-11-29",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0035"
+  },
+  {
+    "patient_id": "P056",
+    "patient_name": "Salvatore Valentini",
+    "treatment": "Dental Cleaning",
+    "total": 60,
+    "currency": "EUR",
+    "invoice_date": "2026-10-30",
+    "due_date": "2026-11-13",
+    "payments": [
+      {
+        "id": "PAY-0038",
+        "date": "2026-11-01",
+        "amount": 36,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0036"
+  },
+  {
+    "patient_id": "P024",
+    "patient_name": "Simone Valentini",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "USD",
+    "invoice_date": "2026-11-01",
+    "due_date": "2026-12-01",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0037"
+  },
+  {
+    "patient_id": "P041",
+    "patient_name": "Alessandro Bruno",
+    "treatment": "Dental Crown",
+    "total": 650,
+    "currency": "USD",
+    "invoice_date": "2026-11-02",
+    "due_date": "2026-11-16",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0038"
+  },
+  {
+    "patient_id": "P100",
+    "patient_name": "Salvatore Mancini",
+    "treatment": "Porcelain Veneers",
+    "total": 450,
+    "currency": "EUR",
+    "invoice_date": "2026-11-02",
+    "due_date": "2026-12-02",
+    "payments": [
+      {
+        "id": "PAY-0050",
+        "date": "2026-11-06",
+        "amount": 450,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0039"
+  },
+  {
+    "patient_id": "P013",
+    "patient_name": "Francesco Pellegrini",
+    "treatment": "Dental Implant",
+    "total": 1400,
+    "currency": "EUR",
+    "invoice_date": "2026-11-06",
+    "due_date": "2026-11-20",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0040"
+  },
+  {
+    "patient_id": "P032",
+    "patient_name": "Francesco Gatti",
+    "treatment": "Dental Check-up",
+    "total": 40,
+    "currency": "EUR",
+    "invoice_date": "2026-11-08",
+    "due_date": "2026-12-08",
+    "payments": [
+      {
+        "id": "PAY-0018",
+        "date": "2026-11-08",
+        "amount": 40,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0041"
+  },
+  {
+    "patient_id": "P065",
+    "patient_name": "Matteo Testa",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "EUR",
+    "invoice_date": "2026-11-08",
+    "due_date": "2026-11-22",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0042"
+  },
+  {
+    "patient_id": "P009",
+    "patient_name": "Davide Rinaldi",
+    "treatment": "Tooth Extraction",
+    "total": 120,
+    "currency": "EUR",
+    "invoice_date": "2026-11-09",
+    "due_date": "2026-12-09",
+    "payments": [
+      {
+        "id": "PAY-0003",
+        "date": "2026-11-09",
+        "amount": 60,
+        "method": "Cash"
+      },
+      {
+        "id": "PAY-0004",
+        "date": "2026-11-16",
+        "amount": 60,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0043"
+  },
+  {
+    "patient_id": "P052",
+    "patient_name": "Silvia Rossi",
+    "treatment": "Dental Filling",
+    "total": 90,
+    "currency": "EUR",
+    "invoice_date": "2026-11-09",
+    "due_date": "2026-11-23",
+    "payments": [
+      {
+        "id": "PAY-0034",
+        "date": "2026-11-11",
+        "amount": 27,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0044"
+  },
+  {
+    "patient_id": "P110",
+    "patient_name": "Beatrice Bruno",
+    "treatment": "Teeth Whitening",
+    "total": 280,
+    "currency": "EUR",
+    "invoice_date": "2026-11-09",
+    "due_date": "2026-12-09",
+    "payments": [
+      {
+        "id": "PAY-0053",
+        "date": "2026-11-11",
+        "amount": 84,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0045"
+  },
+  {
+    "patient_id": "P058",
+    "patient_name": "Fabio Rinaldi",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "EUR",
+    "invoice_date": "2026-11-10",
+    "due_date": "2026-11-24",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0046"
+  },
+  {
+    "patient_id": "P028",
+    "patient_name": "Roberta Mancini",
+    "treatment": "Braces Consultation",
+    "total": 50,
+    "currency": "USD",
+    "invoice_date": "2026-11-11",
+    "due_date": "2026-11-25",
+    "payments": [
+      {
+        "id": "PAY-0014",
+        "date": "2026-11-13",
+        "amount": 15,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0047"
+  },
+  {
+    "patient_id": "P035",
+    "patient_name": "Vincenzo Colombo",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "USD",
+    "invoice_date": "2026-11-11",
+    "due_date": "2026-11-25",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0048"
+  },
+  {
+    "patient_id": "P047",
+    "patient_name": "Cristian Piras",
+    "treatment": "Dental Check-up",
+    "total": 40,
+    "currency": "USD",
+    "invoice_date": "2026-11-11",
+    "due_date": "2026-11-25",
+    "payments": [
+      {
+        "id": "PAY-0029",
+        "date": "2026-11-13",
+        "amount": 12,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0049"
+  },
+  {
+    "patient_id": "P072",
+    "patient_name": "Irene Moretti",
+    "treatment": "Dental Cleaning",
+    "total": 60,
+    "currency": "EUR",
+    "invoice_date": "2026-11-11",
+    "due_date": "2026-12-11",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0050"
+  },
+  {
+    "patient_id": "P078",
+    "patient_name": "Simone Serra",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "USD",
+    "invoice_date": "2026-11-11",
+    "due_date": "2026-12-11",
+    "payments": [
+      {
+        "id": "PAY-0041",
+        "date": "2026-11-12",
+        "amount": 250,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0051"
+  },
+  {
+    "patient_id": "P036",
+    "patient_name": "Claudia Rossi",
+    "treatment": "Clear Aligners",
+    "total": 2400,
+    "currency": "EUR",
+    "invoice_date": "2026-11-12",
+    "due_date": "2026-12-12",
+    "payments": [
+      {
+        "id": "PAY-0019",
+        "date": "2026-11-12",
+        "amount": 1200,
+        "method": "Cash"
+      },
+      {
+        "id": "PAY-0020",
+        "date": "2026-11-19",
+        "amount": 1200,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0052"
+  },
+  {
+    "patient_id": "P083",
+    "patient_name": "Enrico Fontana",
+    "treatment": "Retainer Fitting",
+    "total": 150,
+    "currency": "EUR",
+    "invoice_date": "2026-11-12",
+    "due_date": "2026-12-12",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0053"
+  },
+  {
+    "patient_id": "P015",
+    "patient_name": "Martina Valentini",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "EUR",
+    "invoice_date": "2026-11-13",
+    "due_date": "2026-11-27",
+    "payments": [
+      {
+        "id": "PAY-0008",
+        "date": "2026-11-15",
+        "amount": 75,
+        "method": "Bank Transfer"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0054"
+  },
+  {
+    "patient_id": "P050",
+    "patient_name": "Enrico Costa",
+    "treatment": "Dental Crown",
+    "total": 650,
+    "currency": "USD",
+    "invoice_date": "2026-11-13",
+    "due_date": "2026-12-13",
+    "payments": [
+      {
+        "id": "PAY-0033",
+        "date": "2026-11-15",
+        "amount": 650,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0055"
+  },
+  {
+    "patient_id": "P056",
+    "patient_name": "Salvatore Valentini",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "EUR",
+    "invoice_date": "2026-11-13",
+    "due_date": "2026-12-13",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0056"
+  },
+  {
+    "patient_id": "P098",
+    "patient_name": "Vincenzo Bernardi",
+    "treatment": "Teeth Whitening",
+    "total": 280,
+    "currency": "EUR",
+    "invoice_date": "2026-11-14",
+    "due_date": "2026-11-28",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0057"
+  },
+  {
+    "patient_id": "P069",
+    "patient_name": "Nicola Moretti",
+    "treatment": "Fluoride Treatment",
+    "total": 35,
+    "currency": "EUR",
+    "invoice_date": "2026-11-15",
+    "due_date": "2026-11-29",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0058"
+  },
+  {
+    "patient_id": "P060",
+    "patient_name": "Luca Villa",
+    "treatment": "Porcelain Veneers",
+    "total": 450,
+    "currency": "EUR",
+    "invoice_date": "2026-11-16",
+    "due_date": "2026-12-16",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0059"
+  },
+  {
+    "patient_id": "P002",
+    "patient_name": "Giovanni Verdi",
+    "treatment": "Dental Filling",
+    "total": 250,
+    "currency": "USD",
+    "invoice_date": "2026-11-18",
+    "due_date": "2026-12-18",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0060"
+  },
+  {
+    "patient_id": "P101",
+    "patient_name": "Ilaria Colombo",
+    "treatment": "Dental Implant",
+    "total": 1400,
+    "currency": "EUR",
+    "invoice_date": "2026-11-18",
+    "due_date": "2026-12-18",
+    "payments": [
+      {
+        "id": "PAY-0051",
+        "date": "2026-11-20",
+        "amount": 560,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0061"
+  },
+  {
+    "patient_id": "P083",
+    "patient_name": "Enrico Fontana",
+    "treatment": "Dental Crown",
+    "total": 650,
+    "currency": "EUR",
+    "invoice_date": "2026-11-19",
+    "due_date": "2026-12-03",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0062"
+  },
+  {
+    "patient_id": "P084",
+    "patient_name": "Federica Gallo",
+    "treatment": "Dental Implant",
+    "total": 1400,
+    "currency": "EUR",
+    "invoice_date": "2026-11-21",
+    "due_date": "2026-12-05",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0063"
+  },
+  {
+    "patient_id": "P008",
+    "patient_name": "Alessia Conti",
+    "treatment": "Dental Cleaning",
+    "total": 90,
+    "currency": "EUR",
+    "invoice_date": "2026-11-22",
+    "due_date": "2026-12-22",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0064"
+  },
+  {
+    "patient_id": "P088",
+    "patient_name": "Francesco Ferri",
+    "treatment": "Dental Cleaning",
+    "total": 60,
+    "currency": "USD",
+    "invoice_date": "2026-11-23",
+    "due_date": "2026-12-07",
+    "payments": [
+      {
+        "id": "PAY-0044",
+        "date": "2026-11-25",
+        "amount": 36,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0065"
+  },
+  {
+    "patient_id": "P091",
+    "patient_name": "Antonio Rizzo",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "EUR",
+    "invoice_date": "2026-11-23",
+    "due_date": "2026-12-23",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0066"
+  },
+  {
+    "patient_id": "P106",
+    "patient_name": "Francesca Russo",
+    "treatment": "Root Canal",
+    "total": 380,
+    "currency": "EUR",
+    "invoice_date": "2026-11-23",
+    "due_date": "2026-12-07",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0067"
+  },
+  {
+    "patient_id": "P055",
+    "patient_name": "Elisa Colombo",
+    "treatment": "Dental Implant",
+    "total": 1400,
+    "currency": "EUR",
+    "invoice_date": "2026-11-24",
+    "due_date": "2026-12-24",
+    "payments": [
+      {
+        "id": "PAY-0037",
+        "date": "2026-11-26",
+        "amount": 420,
+        "method": "Card"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0068"
+  },
+  {
+    "patient_id": "P094",
+    "patient_name": "Silvia Bianchi",
+    "treatment": "Dental Cleaning",
+    "total": 60,
+    "currency": "EUR",
+    "invoice_date": "2026-11-24",
+    "due_date": "2026-12-08",
+    "payments": [
+      {
+        "id": "PAY-0049",
+        "date": "2026-11-27",
+        "amount": 60,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0069"
+  },
+  {
+    "patient_id": "P044",
+    "patient_name": "Riccardo Testa",
+    "treatment": "Dental Crown",
+    "total": 650,
+    "currency": "EUR",
+    "invoice_date": "2026-11-25",
+    "due_date": "2026-12-09",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0070"
+  },
+  {
+    "patient_id": "P048",
+    "patient_name": "Serena Farina",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "USD",
+    "invoice_date": "2026-11-27",
+    "due_date": "2026-12-27",
+    "payments": [
+      {
+        "id": "PAY-0030",
+        "date": "2026-11-29",
+        "amount": 125,
+        "method": "Cash"
+      }
+    ],
+    "notes": "",
+    "id": "INV-0071"
+  },
+  {
+    "patient_id": "P085",
+    "patient_name": "Cristian Ricci",
+    "treatment": "Dental Check-up",
+    "total": 40,
+    "currency": "EUR",
+    "invoice_date": "2026-11-27",
+    "due_date": "2026-12-11",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0072"
+  },
+  {
+    "patient_id": "P108",
+    "patient_name": "Francesca Villa",
+    "treatment": "Dental Check-up",
+    "total": 40,
+    "currency": "EUR",
+    "invoice_date": "2026-11-28",
+    "due_date": "2026-12-28",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0073"
+  },
+  {
+    "patient_id": "P051",
+    "patient_name": "Diego Piras",
+    "treatment": "Tooth Extraction",
+    "total": 120,
+    "currency": "EUR",
+    "invoice_date": "2026-11-29",
+    "due_date": "2026-12-13",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0074"
+  },
+  {
+    "patient_id": "P085",
+    "patient_name": "Cristian Ricci",
+    "treatment": "Wisdom Tooth Removal",
+    "total": 250,
+    "currency": "EUR",
+    "invoice_date": "2026-11-29",
+    "due_date": "2026-12-13",
+    "payments": [],
+    "notes": "",
+    "id": "INV-0075"
+  }
+]

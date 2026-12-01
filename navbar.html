@@ -1,0 +1,35 @@
+<!-- Global navigation bar: brand, six tabs, notifications, settings and profile. -->
+<header class="navbar">
+  <a class="brand" href="#patients" aria-label="DentalPro home">
+    <span class="brand-logo"><span data-icon="tooth"></span></span>
+    <span class="brand-name">DentalPro</span>
+  </a>
+
+  <nav aria-label="Main navigation">
+    <ul class="nav-links">
+      <li><a class="nav-link" href="#overview" data-tab="overview">Overview</a></li>
+      <li><a class="nav-link" href="#patients" data-tab="patients" aria-current="page">Patients</a></li>
+      <li><a class="nav-link" href="#appointments" data-tab="appointments">Appointments</a></li>
+      <li><a class="nav-link" href="#treatments" data-tab="treatments">Treatments</a></li>
+      <li><a class="nav-link" href="#billing" data-tab="billing">Billing</a></li>
+      <li><a class="nav-link" href="#reports" data-tab="reports">Reports</a></li>
+    </ul>
+  </nav>
+
+  <div class="nav-right">
+    <button class="icon-circle" id="notif-btn" aria-label="Notifications" aria-haspopup="true" aria-expanded="false">
+      <span data-icon="bell"></span><span class="badge-dot" id="notif-badge">2</span>
+    </button>
+    <button class="icon-circle" id="settings-btn" aria-label="Settings" aria-haspopup="dialog">
+      <span data-icon="settings"></span>
+    </button>
+    <button class="profile-btn" id="profile-btn" aria-haspopup="menu" aria-expanded="false">
+      <span class="profile-avatar">Be</span>
+      <span class="profile-text">
+        <span class="profile-name">Be Confidency</span>
+        <span class="profile-email">helloconfidency@gmail.com</span>
+      </span>
+      <span class="profile-caret" data-icon="chevronDown"></span>
+    </button>
+  </div>
+</header>

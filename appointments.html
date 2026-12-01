@@ -1,0 +1,38 @@
+<!-- APPOINTMENTS TAB -->
+<section class="tab-panel" id="tab-appointments" data-panel="appointments" hidden aria-labelledby="appointments-title">
+  <div class="page-header">
+    <div class="page-title">
+      <h1 id="appointments-title">Appointment Management</h1>
+      <p>Manage patient appointments and clinic schedules.</p>
+    </div>
+    <div class="page-actions">
+      <label class="search-box search-box--header">
+        <span data-icon="search"></span>
+        <input type="search" id="appointments-header-search" placeholder="Search here..." aria-label="Search appointments">
+      </label>
+      <button class="btn btn-primary" data-quick-action aria-haspopup="menu" aria-expanded="false">
+        <span data-icon="plus"></span> Quick Action
+      </button>
+    </div>
+  </div>
+
+  <section class="kpi-bar" id="appointments-kpis" aria-label="Appointment summary"></section>
+
+  <div class="view-bar">
+    <div class="segmented" role="group" aria-label="Appointment view" id="appointments-views">
+      <button type="button" data-view="list" aria-pressed="true">List</button>
+      <button type="button" data-view="day" aria-pressed="false">Day</button>
+      <button type="button" data-view="week" aria-pressed="false">Week</button>
+    </div>
+    <div class="date-nav" id="appointments-datenav" hidden>
+      <button type="button" class="icon-btn" data-nav="prev" aria-label="Previous"><span data-icon="chevronLeft"></span></button>
+      <button type="button" class="btn btn-light btn-sm" data-nav="today">Today</button>
+      <button type="button" class="icon-btn" data-nav="next" aria-label="Next"><span data-icon="chevronRight"></span></button>
+      <input type="date" class="input-sm" id="appointments-date" aria-label="Schedule date">
+      <strong id="appointments-range-label"></strong>
+    </div>
+  </div>
+
+  <section class="card table-card" id="appointments-table"></section>
+  <section class="card schedule-card" id="appointments-schedule" hidden></section>
+</section>

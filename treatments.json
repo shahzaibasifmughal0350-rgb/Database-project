@@ -1,0 +1,162 @@
+[
+  {
+    "id": "T001",
+    "name": "Dental Cleaning",
+    "category": "Preventive Dentistry",
+    "description": "Professional scaling and polishing to remove plaque and tartar.",
+    "price": 60,
+    "currency": "EUR",
+    "duration": 45,
+    "status": "Active"
+  },
+  {
+    "id": "T002",
+    "name": "Dental Check-up",
+    "category": "Preventive Dentistry",
+    "description": "Full oral examination with digital X-rays when needed.",
+    "price": 40,
+    "currency": "EUR",
+    "duration": 30,
+    "status": "Active"
+  },
+  {
+    "id": "T003",
+    "name": "Fluoride Treatment",
+    "category": "Preventive Dentistry",
+    "description": "Topical fluoride application to strengthen enamel.",
+    "price": 35,
+    "currency": "EUR",
+    "duration": 20,
+    "status": "Active"
+  },
+  {
+    "id": "T004",
+    "name": "Dental Filling",
+    "category": "Restorative Dentistry",
+    "description": "Tooth-coloured composite filling to repair cavities.",
+    "price": 90,
+    "currency": "EUR",
+    "duration": 45,
+    "status": "Active"
+  },
+  {
+    "id": "T005",
+    "name": "Dental Crown",
+    "category": "Restorative Dentistry",
+    "description": "Custom ceramic crown that restores a damaged tooth.",
+    "price": 650,
+    "currency": "EUR",
+    "duration": 90,
+    "status": "Active"
+  },
+  {
+    "id": "T006",
+    "name": "Dental Bridge",
+    "category": "Restorative Dentistry",
+    "description": "Fixed bridge that replaces one or more missing teeth.",
+    "price": 900,
+    "currency": "EUR",
+    "duration": 120,
+    "status": "Inactive"
+  },
+  {
+    "id": "T007",
+    "name": "Teeth Whitening",
+    "category": "Cosmetic Dentistry",
+    "description": "In-clinic whitening for a brighter smile.",
+    "price": 280,
+    "currency": "EUR",
+    "duration": 60,
+    "status": "Active"
+  },
+  {
+    "id": "T008",
+    "name": "Porcelain Veneers",
+    "category": "Cosmetic Dentistry",
+    "description": "Thin porcelain shells that improve shape and colour.",
+    "price": 450,
+    "currency": "EUR",
+    "duration": 90,
+    "status": "Active"
+  },
+  {
+    "id": "T009",
+    "name": "Braces Consultation",
+    "category": "Orthodontics",
+    "description": "Assessment and treatment plan for braces.",
+    "price": 50,
+    "currency": "EUR",
+    "duration": 30,
+    "status": "Active"
+  },
+  {
+    "id": "T010",
+    "name": "Clear Aligners",
+    "category": "Orthodontics",
+    "description": "Removable transparent aligners (full treatment plan).",
+    "price": 2400,
+    "currency": "EUR",
+    "duration": 60,
+    "status": "Active"
+  },
+  {
+    "id": "T011",
+    "name": "Retainer Fitting",
+    "category": "Orthodontics",
+    "description": "Fitting of a custom retainer after orthodontic treatment.",
+    "price": 150,
+    "currency": "EUR",
+    "duration": 30,
+    "status": "Active"
+  },
+  {
+    "id": "T012",
+    "name": "Tooth Extraction",
+    "category": "Oral Surgery",
+    "description": "Simple extraction under local anaesthetic.",
+    "price": 120,
+    "currency": "EUR",
+    "duration": 40,
+    "status": "Active"
+  },
+  {
+    "id": "T013",
+    "name": "Wisdom Tooth Removal",
+    "category": "Oral Surgery",
+    "description": "Surgical removal of an impacted wisdom tooth.",
+    "price": 250,
+    "currency": "EUR",
+    "duration": 60,
+    "status": "Active"
+  },
+  {
+    "id": "T014",
+    "name": "Dental Implant",
+    "category": "Oral Surgery",
+    "description": "Titanium implant with abutment placement.",
+    "price": 1400,
+    "currency": "EUR",
+    "duration": 120,
+    "status": "Active"
+  },
+  {
+    "id": "T015",
+    "name": "Root Canal",
+    "category": "Endodontics",
+    "description": "Removal of infected pulp and sealing of the root canals.",
+    "price": 380,
+    "currency": "EUR",
+    "duration": 75,
+    "status": "Active"
+  },
+  {
+    "id": "T016",
+    "name": "Root Canal Retreatment",
+    "category": "Endodontics",
+    "description": "Repeat root canal treatment for a previously treated tooth.",
+    "price": 480,
+    "currency": "EUR",
+    "duration": 90,
+    "status": "Inactive"
+  }
+]

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="app-frame">
+  {% include "partials/navbar.html" %}
+
+  <main id="main" tabindex="-1">
+    {% include "partials/overview.html" %}
+    {% include "partials/patients.html" %}
+    {% include "partials/appointments.html" %}
+    {% include "partials/treatments.html" %}
+    {% include "partials/billing.html" %}
+    {% include "partials/reports.html" %}
+  </main>
+</div>
+
+{% include "partials/modal_container.html" %}
+{% endblock %}

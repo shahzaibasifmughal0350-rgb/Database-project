@@ -1,0 +1,31 @@
+<!-- REPORTS TAB -->
+<section class="tab-panel" id="tab-reports" data-panel="reports" hidden aria-labelledby="reports-title">
+  <div class="page-header">
+    <div class="page-title">
+      <h1 id="reports-title">Clinic Reports</h1>
+      <p>Analyze clinic performance, financial activity, and patient trends.</p>
+    </div>
+    <div class="page-actions">
+      <button class="btn btn-light" id="reports-print"><span data-icon="printer"></span> Print</button>
+      <button class="btn btn-light" id="reports-export">Export CSV <span data-icon="download"></span></button>
+      <button class="btn btn-primary" data-quick-action aria-haspopup="menu" aria-expanded="false">
+        <span data-icon="plus"></span> Quick Action
+      </button>
+    </div>
+  </div>
+
+  <section class="card report-controls" aria-label="Report filters">
+    <label class="field-inline">From <input type="date" id="reports-start"></label>
+    <label class="field-inline">To <input type="date" id="reports-end"></label>
+    <label class="field-inline">Group by
+      <select id="reports-period"><option value="monthly">Monthly</option><option value="weekly">Weekly</option></select>
+    </label>
+    <label class="field-inline">Currency
+      <select id="reports-currency"><option value="EUR">EUR (€)</option><option value="USD">USD ($)</option></select>
+    </label>
+    <button class="btn btn-primary btn-sm" id="reports-apply">Apply</button>
+  </section>
+
+  <section class="kpi-bar" id="reports-kpis" aria-label="Report summary"></section>
+  <div class="panel-grid" id="reports-panels"></div>
+</section>

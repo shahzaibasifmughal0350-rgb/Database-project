@@ -1,0 +1,22 @@
+<!-- BILLING TAB -->
+<section class="tab-panel" id="tab-billing" data-panel="billing" hidden aria-labelledby="billing-title">
+  <div class="page-header">
+    <div class="page-title">
+      <h1 id="billing-title">Billing &amp; Payments</h1>
+      <p>Manage invoices, patient balances, and clinic payments.</p>
+    </div>
+    <div class="page-actions">
+      <label class="search-box search-box--header">
+        <span data-icon="search"></span>
+        <input type="search" id="billing-header-search" placeholder="Search here..." aria-label="Search invoices">
+      </label>
+      <button class="btn btn-primary" data-quick-action aria-haspopup="menu" aria-expanded="false">
+        <span data-icon="plus"></span> Quick Action
+      </button>
+    </div>
+  </div>
+
+  <section class="kpi-bar" id="billing-kpis" aria-label="Billing summary"></section>
+  <div class="chip-row" id="billing-patient-chip" hidden></div>
+  <section class="card table-card" id="billing-table"></section>
+</section>

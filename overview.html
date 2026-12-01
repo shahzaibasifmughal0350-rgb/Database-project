@@ -1,0 +1,39 @@
+<!-- OVERVIEW TAB -->
+<section class="tab-panel" id="tab-overview" data-panel="overview" hidden aria-labelledby="overview-title">
+  <div class="page-header">
+    <div class="page-title">
+      <h1 id="overview-title">Clinic Overview</h1>
+      <p>Monitor your dental clinic's performance and daily activities.</p>
+    </div>
+    <div class="page-actions">
+      <label class="search-box search-box--header">
+        <span data-icon="search"></span>
+        <input type="search" id="overview-header-search" placeholder="Search here..." aria-label="Search the clinic">
+      </label>
+      <button class="btn btn-primary" data-quick-action aria-haspopup="menu" aria-expanded="false">
+        <span data-icon="plus"></span> Quick Action
+      </button>
+    </div>
+  </div>
+
+  <section class="kpi-bar" id="overview-kpis" aria-label="Clinic summary"></section>
+
+  <div class="panel-grid">
+    <section class="card panel" aria-labelledby="ov-appt-h">
+      <h2 id="ov-appt-h">Appointment Summary</h2>
+      <div id="overview-appointments"></div>
+    </section>
+    <section class="card panel" aria-labelledby="ov-rev-h">
+      <h2 id="ov-rev-h">Revenue Summary</h2>
+      <div id="overview-revenue"></div>
+    </section>
+    <section class="card panel" aria-labelledby="ov-act-h">
+      <h2 id="ov-act-h">Recent Activities</h2>
+      <ul class="activity-list" id="overview-activities"></ul>
+    </section>
+    <section class="card panel" aria-labelledby="ov-qa-h">
+      <h2 id="ov-qa-h">Quick Actions</h2>
+      <div class="quick-grid" id="overview-quick"></div>
+    </section>
+  </div>
+</section>

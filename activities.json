@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ACT-00001",
+    "kind": "treatment",
+    "message": "Treatment added: Fluoride Treatment",
+    "timestamp": "2026-11-28T09:06:41"
+  },
+  {
+    "id": "ACT-00002",
+    "kind": "treatment",
+    "message": "Treatment updated: Teeth Whitening price reviewed",
+    "timestamp": "2026-11-29T09:06:41"
+  },
+  {
+    "id": "ACT-00003",
+    "kind": "payment",
+    "message": "Payment received: €420 from Elisa Colombo",
+    "timestamp": "2026-11-29T18:06:41"
+  },
+  {
+    "id": "ACT-00004",
+    "kind": "appointment",
+    "message": "Appointment booked for Marin Jabri with Dr. Sara Moretti",
+    "timestamp": "2026-11-29T22:06:41"
+  },
+  {
+    "id": "ACT-00005",
+    "kind": "patient",
+    "message": "New patient registered: Emanuele Longo",
+    "timestamp": "2026-11-29T23:06:41"
+  },
+  {
+    "id": "ACT-00006",
+    "kind": "payment",
+    "message": "Payment received: €60 from Silvia Bianchi",
+    "timestamp": "2026-11-30T01:06:41"
+  },
+  {
+    "id": "ACT-00007",
+    "kind": "patient",
+    "message": "New patient registered: Riccardo Testa",
+    "timestamp": "2026-11-30T04:06:41"
+  },
+  {
+    "id": "ACT-00008",
+    "kind": "appointment",
+    "message": "Appointment booked for Francesco Santoro with Dr. Chiara Fontana",
+    "timestamp": "2026-11-30T04:06:41"
+  },
+  {
+    "id": "ACT-00009",
+    "kind": "payment",
+    "message": "Payment received: $125 from Serena Farina",
+    "timestamp": "2026-11-30T08:06:41"
+  },
+  {
+    "id": "ACT-00010",
+    "kind": "patient",
+    "message": "New patient registered: Alice Ferri",
+    "timestamp": "2026-11-30T09:06:41"
+  },
+  {
+    "id": "ACT-00011",
+    "kind": "appointment",
+    "message": "Appointment booked for Luca Villa with Dr. Luca Bianchi",
+    "timestamp": "2026-11-30T10:06:41"
+  }
+]
